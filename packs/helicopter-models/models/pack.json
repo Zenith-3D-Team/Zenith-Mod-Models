@@ -1,0 +1,15 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Zenith-3D-Team/Zenith/main/tools/models/pack.schema.json",
+	"id": "helicopter-models",
+	"name": "Helicopter Models (placeholder)",
+	"version": "0.2.0",
+	"author": "unjustodin",
+	"licence": "GPL-3.0",
+	"homepage": "https://github.com/Zenith-3D-Team/Zenith-Mod-Models",
+	"summary": "Textured 3D models for HelicopterRevival's two helicopters and landing pad.",
+	"description": "Unofficial placeholder models, not made or endorsed by the mod's author. Made for the HelicopterRevival mod by kumpuu, twilightthepony, TheKingJo and contributors, https://mods.factorio.com/mod/HelicopterRevival.",
+	"standard": "1.0",
+	"preview": ["preview.jpg"],
+	"icon": "helicopter",
+	"shading": "pbr"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "cargo-ships-models",
+  "name": "Cargo Ships Models (placeholder)",
+  "version": "0.3.0",
+  "api": 1.91,
+  "author": "unjustodin",
+  "description": "Unofficial placeholder models, not made or endorsed by the mod's author. Made for the Cargo Ships mod by schnurrebutz (rude_grass), https://mods.factorio.com/mod/cargo-ships. 3D models for the Cargo Ships mod: ships, boats, buoys, port, ship pumps, rail bridge, waterways, and the oil rig and floating electric pole of its companion mods (by robot256).",
+  "model_pack": "models",
+  "recommends_for": [
+    "cargo-ships",
+    "cargo-ships-graphics",
+    "cargo-ships-oil-rig",
+    "cargo-ships-floating-electric-pole"
+  ]
+}

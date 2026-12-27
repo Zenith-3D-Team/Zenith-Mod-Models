@@ -1,0 +1,17 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Zenith-3D-Team/Zenith/main/tools/models/pack.schema.json",
+	"id": "flare-stack-models",
+	"name": "Flare Stack Models (placeholder)",
+	"version": "0.2.0",
+	"author": "unjustodin",
+	"licence": "GPL-3.0",
+	"homepage": "https://github.com/Zenith-3D-Team/Zenith-Mod-Models",
+	"summary": "Weathered metal models for the Flare Stack mod",
+	"description": "Unofficial placeholder models, not made or endorsed by the mod's author. Made for the Flare Stack mod by GotLag, pepoluan and others, https://mods.factorio.com/mod/Flare%20Stack. 3D models for the Flare Stack mod's flare stack, incinerator and electric incinerator.",
+	"standard": "1.0",
+	"preview": [
+		"preview.png"
+	],
+	"icon": "flare-stack",
+	"shading": "pbr"
+}

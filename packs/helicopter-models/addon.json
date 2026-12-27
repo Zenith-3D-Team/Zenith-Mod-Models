@@ -1,0 +1,12 @@
+{
+	"id": "helicopter-models",
+	"name": "Helicopter Models (placeholder)",
+	"version": "0.2.0",
+	"api": 1.91,
+	"author": "unjustodin",
+	"description": "Unofficial placeholder models, not made or endorsed by the mod's author. Made for the HelicopterRevival mod by kumpuu, twilightthepony, TheKingJo and contributors, https://mods.factorio.com/mod/HelicopterRevival. Textured 3D models for HelicopterRevival's two helicopters and landing pad.",
+	"model_pack": "models",
+	"recommends_for": [
+		"HelicopterRevival"
+	]
+}

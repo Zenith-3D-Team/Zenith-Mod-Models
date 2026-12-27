@@ -1,0 +1,16 @@
+{
+  "standard": "1.0",
+  "id": "fluid-must-flow-models",
+  "name": "Fluid Must Flow Models (placeholder)",
+  "version": "0.2.0",
+  "author": "unjustodin",
+  "licence": "GPL-3.0",
+  "homepage": "https://github.com/Zenith-3D-Team/Zenith-Mod-Models",
+  "summary": "3D models for the Fluid Must Flow mod",
+  "description": "Unofficial placeholder models, not made or endorsed by the mod's author. Made for the Fluid Must Flow mod by Linver, Krastor and raiguard, https://mods.factorio.com/mod/FluidMustFlow. 3D models for the Fluid Must Flow mod: its ducts, duct intake and exhaust and the non-return duct.",
+  "credit": "Zenith add-on · GPL-3.0",
+  "shading": "pbr",
+  "preview": [
+    "preview.png"
+  ]
+}

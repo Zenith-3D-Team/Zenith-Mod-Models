@@ -1,0 +1,27 @@
+{
+  "standard": "1.0",
+  "id": "cargo-ships-models",
+  "name": "Cargo Ships Models (placeholder)",
+  "version": "0.3.0",
+  "author": "unjustodin",
+  "licence": "GPL-3.0",
+  "homepage": "https://github.com/Zenith-3D-Team/Zenith-Mod-Models",
+  "summary": "3D models for the Cargo Ships mod",
+  "description": "Unofficial placeholder models, not made or endorsed by the mod's author. Made for the Cargo Ships mod by schnurrebutz (rude_grass), https://mods.factorio.com/mod/cargo-ships. 3D models for the Cargo Ships mod: ships, boats, buoys, port, ship pumps, rail bridge, waterways, and the oil rig and floating electric pole of its companion mods (by robot256).",
+  "credit": "Zenith add-on · GPL-3.0",
+  "shading": "pbr",
+  "no_pipe_covers": ["ship-loading-pump", "ship-unloading-pump"],
+  "animations": {
+    "oil_rig": {
+      "parts": {
+        "rock_beam": { "mode": "cycle", "wave": "swing", "axis": [0, 0, 1], "angle": 0.2, "period": 2.0 },
+        "spin_crank": { "mode": "spin", "axis": [0, 0, 1], "period": 2.0 },
+        "rig_rods": { "mode": "cycle", "wave": "swing", "slide": [0, 0.33, 0], "period": 2.0 },
+        "rig_polish": { "mode": "cycle", "wave": "swing", "slide": [0, -0.37, 0], "period": 2.0 }
+      }
+    }
+  },
+  "preview": [
+    "preview.png"
+  ]
+}

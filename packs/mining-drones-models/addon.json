@@ -1,0 +1,12 @@
+{
+	"id": "mining-drones-models",
+	"name": "Mining Drones Models (placeholder)",
+	"version": "0.2.0",
+	"api": 1.91,
+	"author": "unjustodin",
+	"description": "Unofficial placeholder models, not made or endorsed by the mod's author. Made for the Mining Drones mod by Klonan, https://mods.factorio.com/mod/Mining_Drones. Textured 3D models for the Mining Drones mod's depot and drones.",
+	"model_pack": "models",
+	"recommends_for": [
+		"Mining_Drones"
+	]
+}
