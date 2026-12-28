@@ -60,6 +60,13 @@ The ducts in every shape, the underground duct, the duct intake and exhaust, and
 For [HelicopterRevival](https://mods.factorio.com/mod/HelicopterRevival) by kumpuu, twilightthepony, TheKingJo and contributors.
 Both helicopters with turning rotors, and the landing pad.
 
+### Krastorio 2
+
+![Krastorio 2 models](pictures/krastorio-2-models.jpg)
+
+For [Krastorio 2](https://mods.factorio.com/mod/Krastorio2) by Krastor, Linver and raiguard.
+What a player meets in the first hours: the wreck, shelter, wind turbine, crusher, greenhouse and sentinel, the loaders, strongboxes and warehouses. The rest of the mod keeps its own pictures.
+
 ### KS Power
 
 ![KS Power models](pictures/ks-power-models.jpg)

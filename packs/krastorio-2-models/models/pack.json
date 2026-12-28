@@ -1,0 +1,538 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Zenith-3D-Team/Zenith/main/tools/models/pack.schema.json",
+	"id": "krastorio-2-models",
+	"name": "Krastorio 2 Models (placeholder)",
+	"version": "0.1.0",
+	"author": "unjustodin",
+	"licence": "GPL-3.0",
+	"homepage": "https://github.com/Zenith-3D-Team/Zenith-Mod-Models",
+	"description": "Unofficial placeholder models, not made or endorsed by the mod's authors. Made for Krastorio 2 by Krastor, Linver and raiguard, https://mods.factorio.com/mod/Krastorio2. Textured 3D models for what a player meets in the first hours: the four pieces of the wreck, the shelter, the wind turbine, the crusher, the greenhouse, the sentinel, five loaders, six strongboxes and six warehouses, and small ones for belts and the ground.",
+	"standard": "1.0",
+	"preview": [
+		"preview.png"
+	],
+	"icon": "kr-shelter-container",
+	"shading": "pbr",
+	"sizes": {
+		"kr-spaceship-reactor": [
+			3,
+			2
+		],
+		"kr-spaceship-research-computer": [
+			5,
+			3
+		],
+		"kr-spaceship-material-fabricator-1": [
+			3,
+			2
+		],
+		"kr-spaceship-material-fabricator-2": [
+			2,
+			3
+		],
+		"kr-shelter-container": [
+			6,
+			6
+		],
+		"kr-inactive-shelter": [
+			6,
+			6
+		],
+		"kr-wind-turbine": [
+			3,
+			3
+		],
+		"kr-crusher": [
+			7,
+			7
+		],
+		"kr-greenhouse": [
+			7,
+			7
+		],
+		"kr-sentinel": [
+			1,
+			1
+		],
+		"kr-loader": [
+			1,
+			1
+		],
+		"kr-fast-loader": [
+			1,
+			1
+		],
+		"kr-express-loader": [
+			1,
+			1
+		],
+		"kr-advanced-loader": [
+			1,
+			1
+		],
+		"kr-superior-loader": [
+			1,
+			1
+		],
+		"kr-strongbox": [
+			2,
+			2
+		],
+		"kr-passive-provider-strongbox": [
+			2,
+			2
+		],
+		"kr-storage-strongbox": [
+			2,
+			2
+		],
+		"kr-active-provider-strongbox": [
+			2,
+			2
+		],
+		"kr-requester-strongbox": [
+			2,
+			2
+		],
+		"kr-buffer-strongbox": [
+			2,
+			2
+		],
+		"kr-warehouse": [
+			6,
+			6
+		],
+		"kr-passive-provider-warehouse": [
+			6,
+			6
+		],
+		"kr-storage-warehouse": [
+			6,
+			6
+		],
+		"kr-active-provider-warehouse": [
+			6,
+			6
+		],
+		"kr-requester-warehouse": [
+			6,
+			6
+		],
+		"kr-buffer-warehouse": [
+			6,
+			6
+		]
+	},
+	"animations": {
+		"kr-shelter-container": {
+			"parts": {
+				"spin_fan": {
+					"mode": "spin",
+					"axis": [
+						0,
+						1,
+						0
+					],
+					"period": 0.6,
+					"scatter": true,
+					"always": true
+				}
+			}
+		},
+		"kr-inactive-shelter": {
+			"parts": {
+				"spin_fan": {
+					"mode": "still"
+				}
+			}
+		},
+		"kr-wind-turbine": {
+			"parts": {
+				"spin_rotor": {
+					"mode": "spin",
+					"axis": [
+						0,
+						1,
+						0
+					],
+					"period": 1.875,
+					"always": true,
+					"scatter": true
+				}
+			}
+		},
+		"kr-crusher": {
+			"parts": {
+				"spin_shaft_w": {
+					"mode": "spin",
+					"axis": [
+						0,
+						0,
+						1
+					],
+					"period": 2.4
+				},
+				"spin_shaft_e": {
+					"mode": "spin",
+					"axis": [
+						0,
+						0,
+						1
+					],
+					"period": 2.4,
+					"speed": -1
+				},
+				"spin_fan": {
+					"mode": "spin",
+					"axis": [
+						0,
+						1,
+						0
+					],
+					"period": 0.6,
+					"scatter": true
+				}
+			}
+		},
+		"kr-sentinel": {
+			"parts": {
+				"spin_head": {
+					"mode": "spin",
+					"axis": [
+						0,
+						1,
+						0
+					],
+					"period": 11.1,
+					"speed": -1,
+					"scatter": true
+				}
+			}
+		},
+		"kr-spaceship-reactor": {
+			"parts": {
+				"glow_spark": {
+					"flicker": true
+				}
+			}
+		},
+		"kr-spaceship-research-computer": {
+			"parts": {
+				"glow_beams": {
+					"flicker": true
+				}
+			}
+		},
+		"kr-spaceship-material-fabricator-1": {
+			"parts": {
+				"spin_gear": {
+					"mode": "spin",
+					"axis": [
+						-0.227332,
+						0.970296,
+						0.082742
+					],
+					"period": 1.6,
+					"speed": 1
+				},
+				"bob_a": {
+					"mode": "cycle",
+					"wave": "out",
+					"slide": [
+						-0.02273,
+						0.09703,
+						0.00827
+					],
+					"period": 1.0,
+					"phase": 0.0
+				},
+				"bob_b": {
+					"mode": "cycle",
+					"wave": "out",
+					"slide": [
+						-0.02273,
+						0.09703,
+						0.00827
+					],
+					"period": 1.0,
+					"phase": 0.333
+				},
+				"bob_c": {
+					"mode": "cycle",
+					"wave": "out",
+					"slide": [
+						-0.02273,
+						0.09703,
+						0.00827
+					],
+					"period": 1.0,
+					"phase": 0.667
+				}
+			}
+		},
+		"kr-spaceship-material-fabricator-2": {
+			"parts": {
+				"spin_gear": {
+					"mode": "spin",
+					"axis": [
+						-0.09841,
+						0.990268,
+						0.09841
+					],
+					"period": 1.6,
+					"speed": 1
+				},
+				"roll_a": {
+					"mode": "spin",
+					"axis": [
+						0.959966,
+						0.120527,
+						-0.252859
+					],
+					"period": 1.2,
+					"speed": 1
+				},
+				"roll_b": {
+					"mode": "spin",
+					"axis": [
+						0.959966,
+						0.120527,
+						-0.252859
+					],
+					"period": 1.2,
+					"speed": -1
+				},
+				"roll_c": {
+					"mode": "spin",
+					"axis": [
+						0.959966,
+						0.120527,
+						-0.252859
+					],
+					"period": 1.2,
+					"speed": 1
+				}
+			}
+		},
+		"kr-passive-provider-strongbox": {
+			"parts": {
+				"hatch_w": {
+					"mode": "hatch",
+					"slide": [
+						-0.39,
+						0,
+						0
+					],
+					"reach": 2.0
+				},
+				"hatch_e": {
+					"mode": "hatch",
+					"slide": [
+						0.39,
+						0,
+						0
+					],
+					"reach": 2.0
+				}
+			}
+		},
+		"kr-storage-strongbox": {
+			"parts": {
+				"hatch_w": {
+					"mode": "hatch",
+					"slide": [
+						-0.39,
+						0,
+						0
+					],
+					"reach": 2.0
+				},
+				"hatch_e": {
+					"mode": "hatch",
+					"slide": [
+						0.39,
+						0,
+						0
+					],
+					"reach": 2.0
+				}
+			}
+		},
+		"kr-active-provider-strongbox": {
+			"parts": {
+				"hatch_w": {
+					"mode": "hatch",
+					"slide": [
+						-0.39,
+						0,
+						0
+					],
+					"reach": 2.0
+				},
+				"hatch_e": {
+					"mode": "hatch",
+					"slide": [
+						0.39,
+						0,
+						0
+					],
+					"reach": 2.0
+				}
+			}
+		},
+		"kr-requester-strongbox": {
+			"parts": {
+				"hatch_w": {
+					"mode": "hatch",
+					"slide": [
+						-0.39,
+						0,
+						0
+					],
+					"reach": 2.0
+				},
+				"hatch_e": {
+					"mode": "hatch",
+					"slide": [
+						0.39,
+						0,
+						0
+					],
+					"reach": 2.0
+				}
+			}
+		},
+		"kr-buffer-strongbox": {
+			"parts": {
+				"hatch_w": {
+					"mode": "hatch",
+					"slide": [
+						-0.39,
+						0,
+						0
+					],
+					"reach": 2.0
+				},
+				"hatch_e": {
+					"mode": "hatch",
+					"slide": [
+						0.39,
+						0,
+						0
+					],
+					"reach": 2.0
+				}
+			}
+		},
+		"kr-passive-provider-warehouse": {
+			"parts": {
+				"hatch_w": {
+					"mode": "hatch",
+					"slide": [
+						-0.743,
+						0,
+						0
+					],
+					"reach": 2.0
+				},
+				"hatch_e": {
+					"mode": "hatch",
+					"slide": [
+						0.743,
+						0,
+						0
+					],
+					"reach": 2.0
+				}
+			}
+		},
+		"kr-storage-warehouse": {
+			"parts": {
+				"hatch_w": {
+					"mode": "hatch",
+					"slide": [
+						-0.743,
+						0,
+						0
+					],
+					"reach": 2.0
+				},
+				"hatch_e": {
+					"mode": "hatch",
+					"slide": [
+						0.743,
+						0,
+						0
+					],
+					"reach": 2.0
+				}
+			}
+		},
+		"kr-active-provider-warehouse": {
+			"parts": {
+				"hatch_w": {
+					"mode": "hatch",
+					"slide": [
+						-0.743,
+						0,
+						0
+					],
+					"reach": 2.0
+				},
+				"hatch_e": {
+					"mode": "hatch",
+					"slide": [
+						0.743,
+						0,
+						0
+					],
+					"reach": 2.0
+				}
+			}
+		},
+		"kr-requester-warehouse": {
+			"parts": {
+				"hatch_w": {
+					"mode": "hatch",
+					"slide": [
+						-0.743,
+						0,
+						0
+					],
+					"reach": 2.0
+				},
+				"hatch_e": {
+					"mode": "hatch",
+					"slide": [
+						0.743,
+						0,
+						0
+					],
+					"reach": 2.0
+				}
+			}
+		},
+		"kr-buffer-warehouse": {
+			"parts": {
+				"hatch_w": {
+					"mode": "hatch",
+					"slide": [
+						-0.743,
+						0,
+						0
+					],
+					"reach": 2.0
+				},
+				"hatch_e": {
+					"mode": "hatch",
+					"slide": [
+						0.743,
+						0,
+						0
+					],
+					"reach": 2.0
+				}
+			}
+		}
+	}
+}

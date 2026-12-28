@@ -17,6 +17,7 @@ These packs are models for other people's mods. Without those mods there would b
 | `flare-stack-models` | [Flare Stack](https://mods.factorio.com/mod/Flare%20Stack) (`Flare Stack`) | GotLag, pepoluan and others | MIT, Copyright (c) 2016-2024 GotLag, pepoluan |
 | `fluid-must-flow-models` | [Fluid Must Flow](https://mods.factorio.com/mod/FluidMustFlow) (`FluidMustFlow`) | Linver, Krastor and raiguard | GNU LGPLv3 |
 | `helicopter-models` | [HelicopterRevival](https://mods.factorio.com/mod/HelicopterRevival) (`HelicopterRevival`) | kumpuu, twilightthepony, TheKingJo and contributors | MIT |
+| `krastorio-2-models` | [Krastorio 2](https://mods.factorio.com/mod/Krastorio2) (`Krastorio2`) | Krastor, Linver and raiguard | GNU LGPLv3 |
 | `ks-power-models` | [KS Power](https://mods.factorio.com/mod/KS_Power) (`KS_Power`) | Klonan | GNU GPLv3 |
 | `mining-drones-models` | [Mining Drones](https://mods.factorio.com/mod/Mining_Drones) (`Mining_Drones`) | Klonan | GNU LGPLv3 |
 
@@ -26,6 +27,8 @@ The licences are the ones on the mods' own pages. The mods' own credits also nam
 - **Flare Stack:** snouz (the graphics since version 3.0).
 - **Fluid Must Flow:** raiguard (maintainer), Krastor (original artist), Linver (original maintainer), iicyan (original
   code) and Snouz (updated sprites).
+- **Krastorio 2:** raiguard (maintainer), Krastor (graphics and design), Linver (original code and sounds) and Snouz (updated
+  graphics), among others.
 
 ## What we made
 
