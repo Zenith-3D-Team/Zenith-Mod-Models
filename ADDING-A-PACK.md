@@ -19,6 +19,9 @@ Rules:
   pictures, also not as a background.
 - **Models only.** A pack has no program in it, so no `entry` in `addon.json`.
 - Say in the description and the README that the pack is unofficial, and name the mod's authors.
+- **Read the mod's licence, its readme and its page first.** Some authors ask that their graphics aren't used without
+  permission, whatever the licence says. Then ask before you publish. Until then the pack's folder has an `ON-HOLD.md` that
+  says why, and `build.py` refuses it.
 
 Then:
 

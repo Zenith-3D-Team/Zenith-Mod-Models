@@ -25,6 +25,8 @@ TEXT = {".json", ".md", ".txt", ""}
 MODELS = {".glb", ".png", ".jpg", ".jpeg", ".webp", ".json", ".md", ".txt"}
 BIGGEST = 256 * 1024 * 1024
 UNOFFICIAL = "unofficial"
+HOLD = "ON-HOLD.md"  # in a pack's folder: it waits, for its mod's author or for us, and says why
+HELD = ROOT / ".zenith-local/on-hold.txt"  # the ids that wait, one a line, on the PC releases are made on; not in the repository
 
 
 def read(path):
@@ -36,6 +38,8 @@ def read(path):
 
 def problems(folder):
     """What is wrong with a pack, in plain words."""
+    if (folder / HOLD).exists() or (HELD.is_file() and folder.name in HELD.read_text(encoding="utf-8").split()):
+        return [f"is on hold, so it can't be built or published: take packs/{folder.name} out"]
     out = []
     for name in TOP + ("models/pack.json", "models/LICENSE.txt"):
         if not (folder / name).is_file():
