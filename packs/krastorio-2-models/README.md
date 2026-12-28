@@ -9,5 +9,6 @@ What a player meets in the first hours: the four pieces of the wreck, the shelte
 **Install:** in Zenith's launcher under **Model packs → Mods**. By hand: put `krastorio-2-models_0.1.0.zip`, still zipped, in the
 `addons` folder in Zenith's user folder, restart Zenith and switch it on in **Add-ons**. It needs Zenith 0.3.4 or newer.
 
-Credits are in `CREDITS.md`. The models are GPL-3.0 (`LICENSE`); how they are made is in
-[Zenith-Mod-Models](https://github.com/Zenith-3D-Team/Zenith-Mod-Models/tree/main/packs/krastorio-2-models).
+The mod credits Krastor and snouz for its graphics, among others. Everyone is in `CREDITS.md`, the mod's licence in `models/UPSTREAM-NOTICES.txt`. The
+models are GPL-3.0 (`LICENSE`); their source is `krastorio-2-models_0.1.0-source.zip`, beside the zip in
+[every release](https://github.com/Zenith-3D-Team/Zenith-Mod-Models/releases).

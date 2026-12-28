@@ -1,0 +1,71 @@
+Aircraft | Credits and licence notices
+
+Unofficial 3D models by the Zenith project for use with the mod below.
+The credits identify the original designs and contributors. The mod authors
+and artists have not endorsed this pack. The upstream notices apply to the
+material they cover. See CREDITS.md and LICENSE for the Zenith work.
+
+Aircraft 2.3.5 (MeteorSwarm) and Aircraft (Old version) 1.9.0 (Thomasnotused).
+Original mod by Eldwen. Entity graphics by YuokiTani. HD artwork by snouz.
+https://mods.factorio.com/mod/Aircraft-space-age
+https://mods.factorio.com/mod/Aircraft
+Both MIT notices below are from the Aircraft 2.3.5 distribution.
+
+What Zenith made and changed
+
+The models and their textures are new files, made by unjustodin for Zenith
+on 22 December 2026. They follow the shapes and colours of the artwork named
+above by eye, in 3D. They hold no picture, sound, code or data of the mod or
+of Factorio.
+
+This pack is under the GNU GPL, version 3 (LICENSE).
+
+Its source, with the scripts, the tools and how to build it, is
+aircraft-models_0.2.0-source.zip, beside this pack's zip at
+https://github.com/Zenith-3D-Team/Zenith-Mod-Models/releases
+
+------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2025 Nicholas Gower
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+MIT License
+
+Copyright (c) 2019 Stifling_Bossness
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

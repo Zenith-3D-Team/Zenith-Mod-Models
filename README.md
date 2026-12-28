@@ -30,6 +30,7 @@ The pictures show the models by themselves, without Factorio's ground.
 ![Aircraft models](pictures/aircraft-models.jpg)
 
 For [Aircraft (Old version)](https://mods.factorio.com/mod/Aircraft) by Thomasnotused and [Aircraft (Space Age)](https://mods.factorio.com/mod/Aircraft-space-age) by MeteorSwarm.
+The mod credits YuokiTani and snouz for its graphics.
 The gunship, cargo plane, jet and flying fortress, on the ground and in the air, with their carbon fibre versions.
 
 ### Cargo Ships
@@ -37,6 +38,7 @@ The gunship, cargo plane, jet and flying fortress, on the ground and in the air,
 ![Cargo Ships models](pictures/cargo-ships-models.jpg)
 
 For [Cargo Ships](https://mods.factorio.com/mod/cargo-ships) by schnurrebutz (rude_grass), [Cargo Ships: Oil Rig](https://mods.factorio.com/mod/cargo-ships-oil-rig) by robot256 and [Cargo Ships: Floating Electric Pole](https://mods.factorio.com/mod/cargo-ships-floating-electric-pole) by robot256.
+The mods credit snouz and Jurgy for their graphics.
 The cargo ship, oil tanker and boats, buoys, port, ship pumps, bridge and waterways, the oil rig with its moving pumpjack, and the floating electric pole.
 
 ### Flare Stack
@@ -44,6 +46,7 @@ The cargo ship, oil tanker and boats, buoys, port, ship pumps, bridge and waterw
 ![Flare Stack models](pictures/flare-stack-models.jpg)
 
 For [Flare Stack](https://mods.factorio.com/mod/Flare%20Stack) by GotLag, pepoluan and others.
+The mod credits snouz for its graphics.
 The flare stack, the incinerator and the electric incinerator.
 
 ### Fluid Must Flow
@@ -51,6 +54,7 @@ The flare stack, the incinerator and the electric incinerator.
 ![Fluid Must Flow models](pictures/fluid-must-flow-models.jpg)
 
 For [Fluid Must Flow](https://mods.factorio.com/mod/FluidMustFlow) by Linver, Krastor and raiguard.
+The mod credits Krastor and snouz for its graphics.
 The ducts in every shape, the underground duct, the duct intake and exhaust, and the non-return duct.
 
 ### Helicopter
@@ -58,6 +62,7 @@ The ducts in every shape, the underground duct, the duct intake and exhaust, and
 ![Helicopter models](pictures/helicopter-models.jpg)
 
 For [HelicopterRevival](https://mods.factorio.com/mod/HelicopterRevival) by kumpuu, twilightthepony, TheKingJo and contributors.
+The mod credits snouz and zumf for its helicopters' graphics.
 Both helicopters with turning rotors, and the landing pad.
 
 ### Krastorio 2
@@ -65,6 +70,7 @@ Both helicopters with turning rotors, and the landing pad.
 ![Krastorio 2 models](pictures/krastorio-2-models.jpg)
 
 For [Krastorio 2](https://mods.factorio.com/mod/Krastorio2) by Krastor, Linver and raiguard.
+The mod credits Krastor and snouz for its graphics, among others.
 What a player meets in the first hours: the wreck, shelter, wind turbine, crusher, greenhouse and sentinel, the loaders, strongboxes and warehouses. The rest of the mod keeps its own pictures.
 
 ### KS Power
@@ -72,6 +78,7 @@ What a player meets in the first hours: the wreck, shelter, wind turbine, crushe
 ![KS Power models](pictures/ks-power-models.jpg)
 
 For [KS Power](https://mods.factorio.com/mod/KS_Power) by Klonan.
+The mod credits YuokiTani and snouz for graphics.
 The burner, big burner and petroleum generators, the oil boiler, and the wind turbine with its turning rotor.
 
 ### Mining Drones
@@ -79,6 +86,7 @@ The burner, big burner and petroleum generators, the oil boiler, and the wind tu
 ![Mining Drones models](pictures/mining-drones-models.jpg)
 
 For [Mining Drones](https://mods.factorio.com/mod/Mining_Drones) by Klonan.
+The mod credits snouz for graphics.
 The mining depot, and the drones in the colour of what they carry.
 
 ## Something wrong, or your own mod is missing?
@@ -89,4 +97,7 @@ these mods and want something changed, credited differently or taken down, say s
 
 ## Licence
 
-GPL-3.0, see [LICENSE](LICENSE). Factorio is a trademark of Wube Software; Zenith is a fan project and not made by Wube.
+GPL-3.0, see [LICENSE](LICENSE). The mods have their own licences, which are in each pack. Beside each pack's zip in a release is
+its source, `<id>_<version>-source.zip`; [BUILDING.md](BUILDING.md) says how to build a pack from it.
+
+Factorio is a trademark of Wube Software; Zenith is a fan project and not made by Wube.

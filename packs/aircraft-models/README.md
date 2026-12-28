@@ -9,5 +9,6 @@ The gunship, cargo plane, jet and flying fortress, on the ground and in the air,
 **Install:** in Zenith's launcher under **Model packs → Mods**. By hand: put `aircraft-models_0.2.0.zip`, still zipped, in the
 `addons` folder in Zenith's user folder, restart Zenith and switch it on in **Add-ons**. It needs Zenith 0.3.4 or newer.
 
-Credits are in `CREDITS.md`. The models are GPL-3.0 (`LICENSE`); how they are made is in
-[Zenith-Mod-Models](https://github.com/Zenith-3D-Team/Zenith-Mod-Models/tree/main/packs/aircraft-models).
+The mod credits YuokiTani and snouz for its graphics. Everyone is in `CREDITS.md`, the mod's licence in `models/UPSTREAM-NOTICES.txt`. The
+models are GPL-3.0 (`LICENSE`); their source is `aircraft-models_0.2.0-source.zip`, beside the zip in
+[every release](https://github.com/Zenith-3D-Team/Zenith-Mod-Models/releases).
