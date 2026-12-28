@@ -3,7 +3,7 @@ HelicopterRevival | Credits and licence notices
 Unofficial 3D models by the Zenith project for use with the mod below.
 The credits identify the original designs and contributors. The mod authors
 and artists have not endorsed this pack. The upstream notices apply to the
-material they cover. See CREDITS.md and LICENSE for the Zenith work.
+material they cover. See CREDITS.md and LICENSE.txt for the Zenith work.
 
 HelicopterRevival 0.7.2. Original mod by kumpuu. Contributors include
 Misfire, twilightthepony, TheKingJo and the HelicopterRevival contributors.
@@ -18,7 +18,7 @@ on 22 December 2026. They follow the shapes and colours of the artwork named
 above by eye, in 3D. They hold no picture, sound, code or data of the mod or
 of Factorio. No file of zumf's or anyone else's helicopter model is used.
 
-This pack is under the GNU GPL, version 3 (LICENSE).
+This pack is under the GNU GPL, version 3 (LICENSE.txt).
 
 Its source, with the scripts, the tools and how to build it, is
 helicopter-models_0.2.0-source.zip, beside this pack's zip at

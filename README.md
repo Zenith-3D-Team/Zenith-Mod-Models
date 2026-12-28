@@ -15,11 +15,14 @@ You need Zenith 0.3.4 or newer, and the mod itself from its page on Factorio's m
 **By hand:**
 
 1. Download the zip you want from the [newest release](https://github.com/Zenith-3D-Team/Zenith-Mod-Models/releases/latest).
-2. Put it, still zipped, in the `addons` folder in Zenith's user folder: `%APPDATA%\Godot\app_userdata\Zenith\addons` on
-   Windows, `~/.local/share/godot/app_userdata/Zenith/addons` on Linux.
-3. Restart Zenith and switch it on in **Add-ons**.
+2. Put it, still zipped, in Zenith's `models` folder, which is beside its program. **Open folder** in Zenith's **Model packs**
+   opens it. If an older zip of the same pack is there, take that out.
+3. Restart Zenith. The pack is on, and is listed under **Model packs**, where you can switch it off or move it.
 
-To remove one, delete its zip there.
+To remove one, delete its zip there. When you unpack a new version of Zenith by hand, copy the zips to its `models` folder; the
+launcher does that by itself.
+
+They are model packs, not add-ons: only models, no program.
 
 ## The packs
 

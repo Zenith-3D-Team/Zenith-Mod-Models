@@ -3,7 +3,7 @@ Cargo Ships | Credits and licence notices
 Unofficial 3D models by the Zenith project for use with the mod below.
 The credits identify the original designs and contributors. The mod authors
 and artists have not endorsed this pack. The upstream notices apply to the
-material they cover. See CREDITS.md and LICENSE for the Zenith work.
+material they cover. See CREDITS.md and LICENSE.txt for the Zenith work.
 
 Cargo Ships 2.1.9 and Cargo Ships Graphics 2.1.0 by schnurrebutz (rude_grass).
 Cargo Ships: Oil Rig 2.1.4 and Cargo Ships: Floating Electric Pole 2.1.0
@@ -13,7 +13,7 @@ https://mods.factorio.com/mod/cargo-ships
 https://mods.factorio.com/mod/cargo-ships-graphics
 https://mods.factorio.com/mod/cargo-ships-oil-rig
 https://mods.factorio.com/mod/cargo-ships-floating-electric-pole
-The base mod, oil rig and floating pole list GPLv3. See LICENSE for GPLv3.
+The base mod, oil rig and floating pole list GPLv3. See LICENSE.txt for GPLv3.
 Cargo Ships Graphics lists LGPLv3, reproduced below.
 
 What Zenith made and changed
@@ -25,7 +25,7 @@ picture, sound, code or data of the mod or of Factorio. The mod draws its
 ship pumps with Factorio's own pump, by Wube Software. Ours are Zenith's own
 pump model. The Icons8 icon isn't used.
 
-This pack is under the GNU GPL, version 3 (LICENSE). Where a model follows
+This pack is under the GNU GPL, version 3 (LICENSE.txt). Where a model follows
 artwork under the GNU LGPL, version 3, we pass it on under the GPL, version
 3, as section 7 of the GPL allows.
 

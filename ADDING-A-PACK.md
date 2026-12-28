@@ -1,13 +1,14 @@
 # Adding a pack
 
 A pack is one folder, `packs/<id>/`, and nothing else has to know about it. The easiest start is a copy of
-`packs/ks-power-models`.
+`packs/ks-power-models`. It is a plain model pack: its zip holds what is in `models/`, `README.md` and `CREDITS.md`, and goes into
+Zenith's `models` folder.
 
 | In the folder | What |
 |---|---|
-| `addon.json` | `id` (the folder's name), `name`, `version`, `api`, `author`, `description`, `"model_pack": "models"` and `recommends_for`: every mod the pack is for, by its exact name |
-| `models/` | `pack.json` with the same id and version, `LICENSE.txt`, a preview picture and one `.glb` for each of the mod's prototypes |
-| `README.md`, `CREDITS.md`, `LICENSE` | what it is, the mod with its authors, link and licence, and GPL-3.0 |
+| `models/pack.json` | `id` (the folder's name), `name`, `version`, `author`, `licence`, `description`, `preview` and `for_mods`: every mod the pack is for, by its exact name |
+| `models/` | beside it one `.glb` for each of the mod's prototypes, `items/` for its items, a preview picture and `LICENSE.txt` with the text of GPL-3.0 |
+| `README.md`, `CREDITS.md` | what it is, and the mod with its authors, link and licence |
 | `models/UPSTREAM-NOTICES.txt` | the mod's artists and its licence text, what we made and when, and the name of the source archive |
 | `generate.py` or `tools/make_models.py`, and what it loads | makes every `.glb`; left out of the pack's zip and put into its source archive |
 
@@ -18,7 +19,7 @@ Rules:
 
 - **Our own work only.** No picture, sound, code or data of the mod or of Factorio in the models, the textures or the
   pictures, also not as a background.
-- **Models only.** A pack has no program in it, so no `entry` in `addon.json`.
+- **Models only.** Something with a program in it is an add-on, and doesn't belong here. So no `addon.json`.
 - Say in the description and the README that the pack is unofficial, and name the mod's authors.
 - **Read the mod's licence, its readme and its page first.** Some authors ask that their graphics aren't used without
   permission, whatever the licence says. Then ask before you publish. Until then the pack's folder has an `ON-HOLD.md` that
@@ -39,8 +40,8 @@ Then:
 
 A release is called `v1`, `v2` and so on, and holds the newest zip of **every** pack and its source
 archive, also of those that didn't change:
-Zenith's launcher looks at the newest release only. A pack that isn't in it is no longer offered. Raise a pack's `version`
-in both files whenever its models change, or nobody gets the update.
+Zenith's launcher looks at the newest release only. A pack that isn't in it is no longer offered. Raise the `version` in a
+pack's `pack.json` whenever its models change, or nobody gets the update.
 
 Its notes are in `release-notes/`. After `python build.py`, in PowerShell:
 

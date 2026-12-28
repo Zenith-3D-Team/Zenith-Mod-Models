@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds this add-on's models with Zenith's model tools (tools/models/noblender.py + kit.py).
+"""Builds this pack's models with Zenith's model tools (tools/models/noblender.py + kit.py).
 
     python tools/make_models.py --zenith <Zenith repo> [names...]
 

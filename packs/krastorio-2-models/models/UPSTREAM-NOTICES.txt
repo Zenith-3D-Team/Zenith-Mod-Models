@@ -3,14 +3,14 @@ Krastorio 2 | Credits and licence notices
 Unofficial 3D models by the Zenith project for use with the mod below.
 The credits identify the original designs and contributors. The mod authors
 and artists have not endorsed this pack. The upstream notices apply to the
-material they cover. See CREDITS.md and LICENSE for the Zenith work.
+material they cover. See CREDITS.md and LICENSE.txt for the Zenith work.
 
 Krastorio 2 2.1.4 and Krastorio 2 Assets 2.1.0.
 Original graphics and design by Krastor. Original programming and sound by
 Linver. Maintained by raiguard. Lighting and clarity updates by snouz.
 https://mods.factorio.com/mod/Krastorio2
 https://mods.factorio.com/mod/Krastorio2Assets
-Both list LGPLv3, reproduced below. See LICENSE for GPLv3.
+Both list LGPLv3, reproduced below. See LICENSE.txt for GPLv3.
 
 What Zenith made and changed
 
@@ -22,7 +22,7 @@ Factorio. As far as its files show, its four spaceship wreck machines are
 among them. None of our models follows the Industrial Revolution pictures or
 the second-tier lab, which have terms of their own.
 
-This pack is under the GNU GPL, version 3 (LICENSE). Where a model follows
+This pack is under the GNU GPL, version 3 (LICENSE.txt). Where a model follows
 artwork under the GNU LGPL, version 3, we pass it on under the GPL, version
 3, as section 7 of the GPL allows.
 

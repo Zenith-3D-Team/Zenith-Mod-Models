@@ -1,4 +1,4 @@
-"""Bakes this add-on's models with PBR textures: base colour, normals, and occlusion/roughness/metal.
+"""Bakes this pack's models with PBR textures: base colour, normals, and occlusion/roughness/metal.
 
 Zenith's own baker (tools/models/bake_pbr.py) unwraps a model into one atlas and lays down the
 base weathering (rust, grime, dust, worn edges). This module adds, on the same atlas:

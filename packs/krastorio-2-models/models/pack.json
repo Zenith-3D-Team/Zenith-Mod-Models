@@ -7,6 +7,10 @@
 	"licence": "GPL-3.0",
 	"homepage": "https://github.com/Zenith-3D-Team/Zenith-Mod-Models",
 	"description": "Unofficial placeholder models, not made or endorsed by the mod's authors. Made for Krastorio 2 by Krastor, Linver and raiguard, https://mods.factorio.com/mod/Krastorio2. Textured 3D models for what a player meets in the first hours: the four pieces of the wreck, the shelter, the wind turbine, the crusher, the greenhouse, the sentinel, five loaders, six strongboxes and six warehouses, and small ones for belts and the ground.",
+	"for_mods": [
+		"Krastorio2"
+	],
+	"zenith_min": "0.3.4",
 	"standard": "1.0",
 	"preview": [
 		"preview.png"

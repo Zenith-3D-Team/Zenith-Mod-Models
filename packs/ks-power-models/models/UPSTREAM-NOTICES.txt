@@ -3,13 +3,13 @@ KS Power | Credits and licence notices
 Unofficial 3D models by the Zenith project for use with the mod below.
 The credits identify the original designs and contributors. The mod authors
 and artists have not endorsed this pack. The upstream notices apply to the
-material they cover. See CREDITS.md and LICENSE for the Zenith work.
+material they cover. See CREDITS.md and LICENSE.txt for the Zenith work.
 
 KS Power 2.1.0 by Klonan. Diesel generator and oil boiler graphics by
 YuokiTani. Graphics update by snouz.
 https://mods.factorio.com/mod/KS_Power
 https://mods.factorio.com/mod/KS_Power/changelog
-KS Power lists GPLv3. See LICENSE in this pack for the GPLv3 text.
+KS Power lists GPLv3. See LICENSE.txt in this pack for the GPLv3 text.
 
 What Zenith made and changed
 
@@ -18,7 +18,7 @@ on 22 December 2026. They follow the shapes and colours of the artwork named
 above by eye, in 3D. They hold no picture, sound, code or data of the mod or
 of Factorio.
 
-This pack is under the GNU GPL, version 3 (LICENSE).
+This pack is under the GNU GPL, version 3 (LICENSE.txt).
 
 Its source, with the scripts, the tools and how to build it, is
 ks-power-models_0.2.0-source.zip, beside this pack's zip at

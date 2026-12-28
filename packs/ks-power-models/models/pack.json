@@ -7,14 +7,24 @@
 	"licence": "GPL-3.0",
 	"homepage": "https://github.com/Zenith-3D-Team/Zenith-Mod-Models",
 	"description": "Unofficial placeholder models, not made or endorsed by the mod's author. Made for the KS Power mod by Klonan, https://mods.factorio.com/mod/KS_Power. Textured 3D models for the KS Power mod's generators, oil boiler, big burner and wind turbine.",
+	"for_mods": [
+		"KS_Power"
+	],
+	"zenith_min": "0.3.4",
 	"standard": "1.0",
-	"preview": ["preview.png"],
+	"preview": [
+		"preview.png"
+	],
 	"icon": "petroleum-generator",
 	"shading": "pbr",
 	"animations": {
 		"wind-turbine-2": {
 			"parts": {
-				"spin_rotor": { "always": true, "scatter": true, "period": 2.4 }
+				"spin_rotor": {
+					"always": true,
+					"scatter": true,
+					"period": 2.4
+				}
 			}
 		}
 	}

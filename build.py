@@ -5,8 +5,8 @@
     python build.py <id> ...           only these
     python build.py --prove [<id> ...] build the packs in dist/ again, each from its source archive alone, and compare
 
-In a pack's zip is one folder, <id>/, with addon.json, README.md, CREDITS.md, LICENSE and models/. Its source archive has
-everything that makes it: the pack's scripts, Zenith's model tools, this script and BUILDING.md. The same files give the same
+A pack's zip is a model pack as Zenith reads them: one folder, <id>/, with README.md, CREDITS.md and what is in models/
+(pack.json, the .glb, the licence, the notices, the preview). Its source archive has everything that makes it: the pack's scripts, Zenith's model tools, this script and BUILDING.md. The same files give the same
 zips, byte for byte, on one Python and zlib. Needs Python 3.9 or newer and Pillow (pip install pillow), which looks for the
 PLACEHOLDER bar on the pictures; --prove needs requirements.txt. Uploads nothing.
 """
@@ -25,7 +25,8 @@ import zipfile
 import banner
 
 ROOT = pathlib.Path(__file__).resolve().parent
-TOP = ("addon.json", "README.md", "CREDITS.md", "LICENSE")
+TOP = ("README.md", "CREDITS.md")
+PACK = "models/pack.json"
 NOTICES = "models/UPSTREAM-NOTICES.txt"  # the mod's artists and licence, what we made and when, where the source is
 TEXT = {".json", ".md", ".txt", ".py", ""}
 TOOLS = "zenith/tools/models"  # Zenith's model tools, which the packs' scripts load
@@ -51,24 +52,22 @@ def problems(folder):
     if (folder / HOLD).exists() or (HELD.is_file() and folder.name in HELD.read_text(encoding="utf-8").split()):
         return [f"is on hold, so it can't be built or published: take packs/{folder.name} out"]
     out = []
-    for name in TOP + ("models/pack.json", "models/LICENSE.txt", NOTICES):
+    for name in TOP + (PACK, "models/LICENSE.txt", NOTICES):
         if not (folder / name).is_file():
             out.append(f"no {name}")
     if out:
         return out
-    addon, pack = json.loads(read(folder / "addon.json")), json.loads(read(folder / "models/pack.json"))
-    if addon.get("id") != folder.name or not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", folder.name):
-        out.append("the id in addon.json has to be the folder's name, in small letters, digits and -")
-    if not re.fullmatch(r"\d{1,4}\.\d{1,4}\.\d{1,4}", str(addon.get("version", ""))):
+    pack = json.loads(read(folder / PACK))
+    if pack.get("id") != folder.name or not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", folder.name):
+        out.append("the id in pack.json has to be the folder's name, in small letters, digits and -")
+    if not re.fullmatch(r"\d{1,4}\.\d{1,4}\.\d{1,4}", str(pack.get("version", ""))):
         out.append("version has to look like 1.2.3")
-    for key in ("id", "version"):
-        if pack.get(key) != addon.get(key):
-            out.append(f"{key} isn't the same in addon.json and models/pack.json")
-    if addon.get("model_pack") != "models":
-        out.append('addon.json needs "model_pack": "models"')
-    if "entry" in addon or "native_entry" in addon:
-        out.append("a pack of models has no program: take entry out of addon.json")
-    if UNOFFICIAL not in str(addon.get("description", "")).lower():
+    for key in ("name", "author", "licence", "description"):
+        if not str(pack.get(key, "")).strip():
+            out.append(f"pack.json has no {key}")
+    if any(p.name == "addon.json" for p in folder.rglob("*")):
+        out.append("a pack of models is no add-on: take addon.json out")
+    if UNOFFICIAL not in str(pack.get("description", "")).lower():
         out.append("the description doesn't say that the pack is unofficial")
     if not any(p.suffix.lower() == ".glb" for p in (folder / "models").rglob("*")):
         out.append("no .glb in models/")
@@ -81,9 +80,9 @@ def problems(folder):
         if not (folder / "models" / picture).is_file():
             out.append(f"no preview {picture}")
     credits, everyone, notices = read(folder / "CREDITS.md"), read(ROOT / "CREDITS.md"), read(folder / NOTICES)
-    mods = addon.get("recommends_for") or []
+    mods = pack.get("for_mods") or []
     if not mods:
-        out.append("recommends_for names no mod")
+        out.append("for_mods in pack.json names no mod")
     for mod in mods:
         page = "https://mods.factorio.com/mod/" + mod.replace(" ", "%20")
         for where, text in (("its CREDITS.md", credits), ("the CREDITS.md at the top", everyone), (NOTICES, notices)):
@@ -107,7 +106,7 @@ def problems(folder):
 
 
 def archive(folder):
-    return f"{folder.name}_{json.loads(read(folder / 'addon.json')).get('version')}-source.zip"
+    return f"{folder.name}_{json.loads(read(folder / PACK)).get('version')}-source.zip"
 
 
 def script_of(folder):
@@ -149,23 +148,25 @@ def files_in(folder):
 
 
 def build(folder, out):
-    version = json.loads(read(folder / "addon.json"))["version"]
-    return write(out / f"{folder.name}_{version}.zip", folder.name, folder,
-                 [folder / n for n in TOP] + files_in(folder / "models"))
+    version = json.loads(read(folder / PACK))["version"]
+    return write(out / f"{folder.name}_{version}.zip",
+                 [(folder / n, f"{folder.name}/{n}") for n in TOP] +
+                 [(p, f"{folder.name}/{p.relative_to(folder / 'models').as_posix()}") for p in files_in(folder / "models")])
 
 
 def build_source(folder, out):
     """The repository with only this pack in it. The .glb are left out: the scripts make them."""
     files = [ROOT / n for n in BESIDE] + [ROOT / f"pictures/{folder.name}.jpg"] + files_in(folder) + files_in(ROOT / "zenith")
-    files = [p for p in files if p.suffix not in (".glb", ".pyc")]
-    return write(out / archive(folder), archive(folder)[:-4], ROOT, files)
+    top = archive(folder)[:-4]
+    return write(out / archive(folder), [(p, f"{top}/{p.relative_to(ROOT).as_posix()}") for p in files if p.suffix not in (".glb", ".pyc")])
 
 
-def write(target, top, base, files):
+def write(target, files):
+    """`files`: [a file, its name in the zip]."""
     target.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(target, "w") as z:
-        for p in files:
-            entry = zipfile.ZipInfo(f"{top}/{p.relative_to(base).as_posix()}", (1980, 1, 1, 0, 0, 0))
+        for p, name in files:
+            entry = zipfile.ZipInfo(name, (1980, 1, 1, 0, 0, 0))
             entry.external_attr = 0o100644 << 16
             entry.create_system = 3
             data = p.read_bytes()

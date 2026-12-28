@@ -7,8 +7,9 @@
 The cargo ship, oil tanker and boats, buoys, port, ship pumps, bridge and waterways, the oil rig with its moving pumpjack, and the floating electric pole.
 
 **Install:** in Zenith's launcher under **Model packs → Mods**. By hand: put `cargo-ships-models_0.3.0.zip`, still zipped, in the
-`addons` folder in Zenith's user folder, restart Zenith and switch it on in **Add-ons**. It needs Zenith 0.3.4 or newer.
+`models` folder beside Zenith's program (**Open folder** in Zenith's **Model packs** opens it), take an older one of this pack out,
+and restart Zenith. It needs Zenith 0.3.4 or newer.
 
-The mods credit snouz and Jurgy for their graphics. Everyone is in `CREDITS.md`, the mod's licence in `models/UPSTREAM-NOTICES.txt`. The
-models are GPL-3.0 (`LICENSE`); their source is `cargo-ships-models_0.3.0-source.zip`, beside the zip in
+The mods credit snouz and Jurgy for their graphics. Everyone is in `CREDITS.md`, the mod's licence in `UPSTREAM-NOTICES.txt`. The
+models are GPL-3.0 (`LICENSE.txt`); their source is `cargo-ships-models_0.3.0-source.zip`, beside the zip in
 [every release](https://github.com/Zenith-3D-Team/Zenith-Mod-Models/releases).

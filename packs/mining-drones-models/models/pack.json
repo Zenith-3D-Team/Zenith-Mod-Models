@@ -7,8 +7,14 @@
 	"licence": "GPL-3.0",
 	"homepage": "https://github.com/Zenith-3D-Team/Zenith-Mod-Models",
 	"description": "Unofficial placeholder models, not made or endorsed by the mod's author. Made for the Mining Drones mod by Klonan, https://mods.factorio.com/mod/Mining_Drones. Textured 3D models for the Mining Drones mod's depot and drones.",
+	"for_mods": [
+		"Mining_Drones"
+	],
+	"zenith_min": "0.3.4",
 	"standard": "1.0",
-	"preview": ["preview.png"],
+	"preview": [
+		"preview.png"
+	],
 	"icon": "mining-depot",
 	"shading": "pbr"
 }
