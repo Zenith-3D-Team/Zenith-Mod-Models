@@ -59,6 +59,8 @@ def problems(folder):
     for p in files_in(folder / "models"):
         if p.suffix.lower() not in MODELS:
             out.append(f"{p.relative_to(folder).as_posix()} can't be in a pack of models")
+        if p.suffix.lower() == ".png" and said_in(p.read_bytes()):
+            out.append(f"{p.relative_to(folder).as_posix()} says who made it, when and with what (Blender does): save it without")
     for picture in pack.get("preview", []) or ["(none named)"]:
         if not (folder / "models" / picture).is_file():
             out.append(f"no preview {picture}")
@@ -79,6 +81,16 @@ def problems(folder):
     if picture not in read(ROOT / "README.md"):
         out.append(f"the README.md at the top doesn't show {picture}")
     return out
+
+
+def said_in(png):
+    """The parts of a .png that hold text or a camera's notes."""
+    found, at = [], 8
+    while at + 8 <= len(png):
+        if png[at + 4:at + 8] in (b"tEXt", b"zTXt", b"iTXt", b"eXIf"):
+            found.append(png[at + 4:at + 8])
+        at += 12 + int.from_bytes(png[at:at + 4], "big")
+    return found
 
 
 def files_in(folder):
