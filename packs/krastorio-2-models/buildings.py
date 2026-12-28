@@ -63,18 +63,31 @@ def wind_width(t):
     return .013 + .4745*np.maximum(np.sin(pi*t), 0)**.79
 
 
+SAIL, SAIL_RUST = np.array([114, 112, 108])/255, np.array([163, 103, 47])/255
+
+
 def sail_skin(x, y, z, nx, ny, nz):
-    # Unroll the helix to brush along the length of the sheet. Keep oxidation
-    # near the exposed margins and leave the belly uninterrupted.
+    # Unroll the helix to brush along the length of the sheet. Old steel: grey
+    # with soft clouds, orange rust that runs along the sheet, most of it near
+    # the margins, and a rubbed bright line along the edge. Pale and even, a
+    # sail in the shade looks like a flat sheet of paper.
     t = np.clip((z-.55)/3.05, 0, 1)
     phase = near(np.arctan2(y, x)-tau*t/3, tau/3, -.38)
     u = np.hypot(x, y)*np.sin(phase)
-    edge = c.ramp(wind_width(t)-abs(u), .104, .018)
+    margin = wind_width(t)-abs(u)
     brush = c.noise(u*39, z*2, x+y)
     grain = c.noise(x, y, z, 21)
-    rust = edge*c.ramp(.72*c.noise(x, y, z, 7)+.28*grain, .58, .66)
-    return {"tone": 1+.24*(brush-.5)+.115*(grain-.5),
-            "rust": .63*rust, "lift": .0015*(brush-.5)-.002*rust}
+    blot = c.noise(x, y, z, 2.6)
+    cloud = c.noise(x+5, y, z, 7)
+    streak = c.noise(u*11, z*.9, phase)
+    bloom = .52*c.noise(u*6.5, z*1.7, phase+4)+.32*c.noise(x, y, z, 9)+.16*grain
+    rust = c.ramp(bloom+.1*c.ramp(margin, .22, .02), .605, .655)
+    rub = c.ramp(margin, .03, .008)*c.ramp(cloud, .38, .54)
+    colour = SAIL+(.88*rust*(1-rub))[:, None]*(SAIL_RUST-SAIL)
+    return {"colour": colour,
+            "tone": (1+.62*(blot-.5)+.4*(cloud-.5)+.3*(streak-.5)+.24*(brush-.5)+.3*(grain-.5))*(1+.6*rub),
+            "dark": .2*c.ramp(streak, .56, .74), "rust": .2*rust*c.ramp(grain, .5, .66),
+            "lift": .0015*(brush-.5)-.002*rust}
 
 
 def wind_item_skin(skin):
@@ -86,8 +99,8 @@ def wind_item_skin(skin):
     return scaled
 
 
-PALETTE = {"wind_plate": "74716c", "wind_sheet": "a4a6a4", "wind_hem": "848583",
-           "wind_band": "bf961d", "wind_mini": "74716c", "wind_mini_sheet": "a4a6a4"}
+PALETTE = {"wind_plate": "74716c", "wind_sheet": "72706c", "wind_hem": "a09b94",
+           "wind_band": "bf961d", "wind_mini": "74716c", "wind_mini_sheet": "72706c"}
 SKINS = {"wind_plate": deck_skin, "wind_sheet": sail_skin, "wind_band": wind_band,
          "wind_mini": wind_item_skin(deck_skin), "wind_mini_sheet": wind_item_skin(sail_skin)}
 MODELS, FAMILIES, COPIES = {}, {}, {}
