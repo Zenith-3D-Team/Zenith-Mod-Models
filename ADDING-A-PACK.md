@@ -23,8 +23,11 @@ Rules:
 Then:
 
 1. Add a picture, `pictures/<id>.jpg`, about 1000 pixels wide.
-2. Add the pack to `README.md` and its mods to `CREDITS.md`.
-3. Run `python build.py`. It checks all of this and writes `dist/<id>_<version>.zip` for every pack.
+2. Run `python banner.py <id>`. It puts the orange PLACEHOLDER bar above that picture and the pack's preview; make them
+   without it. A picture made anew needs it again.
+3. Add the pack to `README.md` and its mods to `CREDITS.md`.
+4. Run `python build.py`. It checks all of this, the bar too, and writes `dist/<id>_<version>.zip` for every pack. Both
+   scripts need Pillow (`pip install pillow`).
 
 ## A release
 

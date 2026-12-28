@@ -5,8 +5,8 @@
     python build.py <id> ...   only these
 
 In a zip is one folder, <id>/, with addon.json, README.md, CREDITS.md, LICENSE and models/. The scripts that make the
-models stay in this repository. The same files give the same zip, byte for byte, on one Python and zlib. Needs nothing
-but Python 3.9 or newer, and uploads nothing.
+models stay in this repository. The same files give the same zip, byte for byte, on one Python and zlib. Needs Python 3.9
+or newer and Pillow (pip install pillow), which looks for the PLACEHOLDER bar on the pictures. Uploads nothing.
 """
 import argparse
 import hashlib
@@ -15,6 +15,8 @@ import pathlib
 import re
 import sys
 import zipfile
+
+import banner
 
 ROOT = pathlib.Path(__file__).resolve().parent
 TOP = ("addon.json", "README.md", "CREDITS.md", "LICENSE")
@@ -80,6 +82,9 @@ def problems(folder):
         out.append(f"no {picture}")
     if picture not in read(ROOT / "README.md"):
         out.append(f"the README.md at the top doesn't show {picture}")
+    for p in banner.pictures(folder):
+        if not banner.has(p):
+            out.append(f"{p.relative_to(ROOT).as_posix()} has no PLACEHOLDER bar: python banner.py {folder.name}")
     return out
 
 
